@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/styles.css?v=7">
+  <link rel="stylesheet" href="../css/styles.css?v=11">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -42,11 +42,15 @@
       </dl>
       <p class="in-short"><strong>In short:</strong> One click replaces seven manual steps to start a page; a mocked-backend test suite checks a full sign-up flow in about 20 seconds without a phone.</p>
 
-      <div class="todo-wide">Video 30–45 s: FlowHop button → project opens → test run passes (sanitised: no company, domains, operators, prices)</div>
-
-      <div class="block">
-        <h2 class="section-label">Part 1 · FlowHop: seven steps, one click</h2>
-        <p>Every new page meant the same routine: clone two repos, switch branch, copy two folders into the right brand folder, create a branch and commit, clean up, open the editor. It took several minutes and was easy to get slightly wrong.</p>
+      <div class="block" id="flowhop">
+        <h2 class="section-label">FlowHop</h2>
+        <p>Every new page meant the same routine: clone two repos, switch branch, copy two folders into the right brand folder, create a branch and commit, clean up, open the editor. It took 10–15 minutes and was easy to get slightly wrong.</p>
+        <figure class="case-video">
+          <video controls playsinline preload="metadata" poster="../assets/flowhop-poster.jpg">
+            <source src="../assets/flowhop.mp4" type="video/mp4">
+          </video>
+          <figcaption>FlowHop: seven manual steps become one click. 40 s.</figcaption>
+        </figure>
         <div class="split">
           <div class="terminal">
             <div># paste two repo links, press Hop</div>
@@ -65,11 +69,21 @@
             <article><h3>Shipped like a product</h3><p>VS Code button, setup guide, explainer video, test-case sheet, Mac version.</p></article>
           </div>
         </div>
+        <blockquote class="case-quote">
+          <p>“Sometimes I spent more time setting up a page than designing it. Now I can focus on the design.”</p>
+          <footer>Designer, colleague</footer>
+        </blockquote>
       </div>
 
-      <div class="block">
-        <h2 class="section-label">Part 2 · Testing sign-up flows without a phone</h2>
+      <div class="block" id="flow-tests">
+        <h2 class="section-label">Flow tests</h2>
         <p>The key insight: the whole flow on the page is two backend calls — “start” after the phone number and “verify” after the PIN. So I mocked those two calls inside the test browser: the real page runs, but no SMS is sent and nobody is charged.</p>
+        <figure class="case-video">
+          <video controls playsinline preload="metadata" poster="../assets/flow-tests-poster.jpg">
+            <source src="../assets/flow-tests.mp4" type="video/mp4">
+          </video>
+          <figcaption>Flow tests: a full sign-up flow runs without a real phone. 48 s.</figcaption>
+        </figure>
         <table class="table">
           <thead><tr><th>Level</th><th>What it proves</th><th>When</th></tr></thead>
           <tbody>
@@ -84,16 +98,20 @@
           <article class="impact"><strong>Caught a real break</strong><p>a broken screen switch, with a clear error message</p></article>
         </div>
         <p style="margin-top:14px">Honest limits: mocked tests prove the page works, not that the operator sends the SMS — that’s what levels 2 and 3 are for.</p>
+        <blockquote class="case-quote">
+          <p>“Testing is so much faster when the most painful bugs get caught right away.”</p>
+          <footer>Colleague, Operations team</footer>
+        </blockquote>
       </div>
 
       <div class="block">
         <h2 class="section-label">Impact</h2>
-        <div class="impact-grid">
-          <article class="impact"><strong class="red">X min → Y min</strong><p>to set up a new page</p></article>
-          <article class="impact"><strong class="red">N colleagues</strong><p>using FlowHop</p></article>
-          <article class="impact"><strong class="red">N issues</strong><p>caught in real use</p></article>
+        <div class="impact-grid impact-grid-4">
+          <article class="impact"><strong>10–15 min → 3 min</strong><p>to set up a new page</p></article>
+          <article class="impact"><strong>A couple of minutes</strong><p>to test a sign-up flow — previously this needed a real phone</p></article>
+          <article class="impact"><strong>8 colleagues</strong><p>using FlowHop</p></article>
+          <article class="impact"><strong class="red">Not counted yet</strong><p>issues caught in real use</p></article>
         </div>
-        <p class="todo">TODO · Real numbers only. Run the suite once against live pages from the office network. Add 1 colleague quote. Ask your manager what you may show.</p>
       </div>
 
       <a class="next" href="signup-template.html"><span>Next case</span><strong>Rethinking a mobile sign-up template</strong><em>Case 03 →</em></a>

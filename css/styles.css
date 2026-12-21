@@ -347,7 +347,7 @@ h2 { margin: 0; font-size: clamp(32px, 4vw, 46px); }
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
-.block p { margin: 0; max-width: 46rem; }
+.block p { margin: 0; max-width: none; }
 
 .todo,
 .block p.todo {
@@ -393,12 +393,51 @@ h2 { margin: 0; font-size: clamp(32px, 4vw, 46px); }
   background:
     repeating-linear-gradient(-45deg, #fdecee, #fdecee 8px, #f8d5da 8px, #f8d5da 16px);
 }
+.case-video {
+  margin: 18px 0 0;
+  background: #152033;
+  border-radius: 18px;
+  overflow: hidden;
+}
+.case-video video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #152033;
+}
+.case-video figcaption {
+  padding: 10px 14px 12px;
+  color: #d5ddd4;
+  font-size: 13.5px;
+}
+.case-video + .table { margin-top: 16px; }
+.case-quote {
+  margin: 18px 0 0;
+  padding: 18px 20px 16px;
+  background: white;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--green);
+  border-radius: 0 16px 16px 0;
+}
+.case-quote p,
+.block .case-quote p {
+  margin: 0;
+  max-width: none;
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 1.45;
+}
+.case-quote footer {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
 
 .decisions, .methods, .impact-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 12px;
 }
+.impact-grid-4 { grid-template-columns: repeat(2, 1fr); }
 .methods { grid-template-columns: repeat(4, 1fr); }
 .decision, .impact, .meta { height: 100%; }
 .decision, .impact { padding: 16px; }
