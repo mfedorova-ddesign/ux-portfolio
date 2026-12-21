@@ -3,234 +3,340 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Maria Fedorova — UX researcher &amp; designer</title>
-  <meta name="description" content="Maria Fedorova is a UX researcher and designer in Amsterdam. Selected research, a work project, and a product she built herself.">
+  <title>Maria Fedorova — Product design &amp; design engineering</title>
+  <meta name="description" content="Maria Fedorova is a product designer in Amsterdam who takes ideas from problem to shipped product.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=6">
 </head>
-<body class="home">
+<body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="logo" href="index.html">Maria Fedorova</a>
+      <a class="brand" href="#top">
+        <img class="avatar" src="assets/maria.jpg" width="34" height="34" alt="">
+        Maria Fedorova
+      </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <a href="#work">Work</a>
-        <a href="about.html">About &amp; CV</a>
+        <a href="#about">About</a>
         <a href="#contact">Contact</a>
-        <a class="btn btn-dark nav-cv" href="cv/maria-fedorova-cv.pdf" download>Download CV</a>
+        <a href="cv/Maria_Fedorova_CV_2026.pdf" download>CV</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
+    <section class="hero" id="top">
       <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">UX researcher &amp; designer · Amsterdam</p>
-          <h1>
-            <span class="desk-line">I turn user behaviour</span>
-            <span class="desk-line">into <span class="green">design decisions.</span></span>
-            <span class="mob-line">I turn user<br>behaviour into<br><span class="green">design decisions.</span></span>
-          </h1>
-          <p class="lede">
-            <span class="long">I plan and run research end to end — interviews, usability tests, competitor analysis and synthesis — and design the interfaces that follow. Psychology and medicine taught me why people behave as they do; six years in QA taught me where products break.</span>
-            <span class="short">I plan and run research end to end — interviews, usability tests, competitor analysis and synthesis — and design the interfaces that follow.</span>
-          </p>
+        <div>
+          <p class="eyebrow">Product design · Design engineering</p>
+          <h1>From problem to <span>shipped product.</span></h1>
+          <p class="lede">I’m a product designer who takes ideas all the way to production — research, design and code. Before design I spent six years in QA; I hold an MSc in Psychology and a medical degree.</p>
           <div class="hero-actions">
-            <a class="btn btn-green" href="#work">View case studies</a>
-            <a class="btn btn-ghost btn-about" href="about.html">About &amp; CV</a>
-            <a class="btn btn-ghost btn-cv" href="cv/maria-fedorova-cv.pdf" download>Download CV</a>
+            <a class="btn btn-green" href="#work">See work</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+            <a class="btn btn-ghost" href="cv/Maria_Fedorova_CV_2026.pdf" download>Download CV</a>
           </div>
         </div>
-        <figure class="portrait-card">
-          <img src="assets/portrait.jpg" width="300" height="341" alt="Portrait of Maria Fedorova">
-          <figcaption>
-            <span class="dot" aria-hidden="true"></span>
-            <span>Open to UX Research roles<span class="caption-extra"> · Amsterdam / hybrid</span></span>
-          </figcaption>
-        </figure>
-        <ul class="stats">
-          <li><strong>4+ yrs</strong><span>in UX design</span></li>
-          <li><strong>6 yrs</strong><span>in QA &amp; automation</span></li>
-          <li><strong>MSc</strong><span>Psychology</span></li>
-          <li><strong>MD</strong><span>Medical degree</span></li>
-        </ul>
+        <div class="phone-stage" aria-hidden="true">
+          <img src="assets/jtc-landing.jpg" alt="">
+          <img src="assets/jtc-plan.jpg" alt="">
+        </div>
+      </div>
+      <div class="wrap stats">
+        <div class="stat"><strong>800+</strong><span>design &amp; build tasks shipped since 2022</span></div>
+        <div class="stat"><strong>35+</strong><span>international markets designed for</span></div>
+        <div class="stat"><strong>7 → 1</strong><span>manual steps replaced by one click with my tool</span></div>
       </div>
     </section>
 
-    <section class="work" id="work">
+    <section class="section" id="work">
       <div class="wrap">
-        <div class="section-head">
-          <h2>Selected work</h2>
-          <p class="section-note">Real studies, one work project, one product I built myself</p>
-        </div>
+        <p class="eyebrow">Selected work</p>
+        <h2>Three cases, three sides of how I work</h2>
         <div class="work-grid">
-          <a class="project-card" href="work/finding-a-gp.html">
-            <div class="visual visual-notes" aria-hidden="true">
-              <div class="notes">
-                <p class="note note-y">Would be good to have everything at one place</p>
-                <p class="note note-g">Language became the top priority</p>
-                <p class="note note-p">I hate calling by phone</p>
-              </div>
+          <a class="work-card" href="#jtc">
+            <div class="work-visual">
+              <img src="assets/jtc-generator.jpg" alt="">
+              <img src="assets/jtc-recipe.jpg" alt="">
             </div>
-            <div>
-              <p class="eyebrow">Generative research · Healthcare</p>
-              <h3>Finding a GP in a new country</h3>
-              <p class="long">Competitor analysis, interviews with people who relocated to NL, Poland and Czechia, affinity mapping and a persona.</p>
-              <p class="short">Interviews, competitor analysis, affinity mapping, persona.</p>
-              <ul class="tags">
-                <li>Interviews</li>
-                <li>Competitor analysis</li>
-                <li>Affinity mapping</li>
-              </ul>
+            <div class="work-body">
+              <div class="tags"><span>Product ownership</span><span>Discovery</span><span>Front-end</span></div>
+              <h3>JustThreeCrumbs</h3>
+              <p>Founding and building a meal-planning app for people with type 2 diabetes — from problem to live MVP.</p>
             </div>
           </a>
-
-          <a class="project-card" href="work/gourmate.html">
-            <div class="visual visual-order" aria-hidden="true">
-              <div class="order-card">
-                <strong>Your order</strong>
-                <ul>
-                  <li>Confirmed · 19:02</li>
-                  <li>Cooking · ~12 min</li>
-                  <li>On the way</li>
-                </ul>
-                <div class="courier">Message courier</div>
+          <a class="work-card work-card-dark" href="#toolkit">
+            <div class="work-visual">
+              <div class="terminal">
+                <div>$ flowhop</div>
+                <div class="dim">[1/6] … [6/6] done · editor opened</div>
+                <div>$ npm test</div>
+                <div>✓ 10 checks · ~20 s</div>
               </div>
             </div>
-            <div>
-              <p class="eyebrow">Discovery research · Food delivery</p>
-              <h3>Gourmate: from “hungry” to “ordered”</h3>
-              <p class="long">Combined interviews and usability tests, personas, a journey map and five themes turned into recommendations.</p>
-              <p class="short">Combined interviews and usability tests, journey map.</p>
-              <ul class="tags">
-                <li>Usability testing</li>
-                <li>Interviews</li>
-                <li>Synthesis</li>
-              </ul>
+            <div class="work-body">
+              <div class="tags"><span>Design engineering</span><span>Internal tools</span></div>
+              <h3>Landing-page toolkit</h3>
+              <p>Turning my team’s slowest, most error-prone steps into one-click tools and automated tests.</p>
             </div>
           </a>
-
-          <a class="project-card" href="work/bringing-ux-research.html">
-            <div class="visual visual-phones" aria-hidden="true">
-              <div class="phones">
-                <div class="phone">
-                  <div>Before</div>
-                  <div class="screen"><i></i><i class="w"></i><i></i><i class="w"></i></div>
-                </div>
-                <div class="phone">
-                  <div>After · step 1 of 3</div>
-                  <div class="screen"><i></i><i class="w"></i><i class="go"></i></div>
-                </div>
-              </div>
+          <a class="work-card" href="#template">
+            <div class="work-visual">
+              <img src="assets/signup-after-1.jpg" alt="">
+              <img src="assets/signup-after-3.jpg" alt="">
             </div>
-            <div>
-              <p class="eyebrow">Work project · Landing pages</p>
-              <h3>Bringing UX research to a new team</h3>
-              <p class="long">Research methods, a usability test plan and a redesigned mobile template — partly rolled out.</p>
-              <p class="short">Methods, test plan and a redesigned mobile template.</p>
-              <ul class="tags">
-                <li>Research strategy</li>
-                <li>Test planning</li>
-                <li>Redesign</li>
-              </ul>
-            </div>
-          </a>
-
-          <a class="project-card" href="work/justthreecrumbs.html">
-            <div class="visual visual-meal" aria-hidden="true">
-              <div class="meal-card">
-                <strong>Tuesday plan</strong>
-                <div class="meal-top"><span>Carbs 142 / 160 g</span><span class="gl">GL low</span></div>
-                <div class="bar" aria-hidden="true"><span></span></div>
-                <ul>
-                  <li>Lunch · lentil salad, feta</li>
-                  <li>Dinner · salmon, quinoa</li>
-                </ul>
-              </div>
-            </div>
-            <div>
-              <p class="eyebrow">Own product · Built solo</p>
-              <h3>Justthreecrumbs</h3>
-              <p class="long">Meal planning for people with type 2 diabetes — research toolkit, design and front-end. MVP live.</p>
-              <p class="short">Meal planning for type 2 diabetes. MVP live.</p>
-              <ul class="tags">
-                <li>Research planning</li>
-                <li>Product design</li>
-                <li>Front-end</li>
-              </ul>
+            <div class="work-body">
+              <div class="tags"><span>Product design</span><span>Research strategy</span></div>
+              <h3>Rethinking a mobile sign-up template</h3>
+              <p>Bringing UX research to a team that had never done it — and redesigning our core template.</p>
             </div>
           </a>
         </div>
       </div>
     </section>
 
-    <section class="process" id="process">
-      <div class="wrap">
-        <h2>How I work</h2>
-        <ol class="steps">
-          <li>
-            <span class="step-num">01</span>
-            <div>
-              <h3>Frame</h3>
-              <p class="long">Turn a vague request into a research question and the decision it should inform.</p>
-              <p class="short">A clear research question and the decision it informs.</p>
-            </div>
-          </li>
-          <li>
-            <span class="step-num">02</span>
-            <div>
-              <h3>Research</h3>
-              <p class="long">Choose the lightest method that answers it — interviews, tests, analytics, desk research.</p>
-              <p class="short">The lightest method that answers it.</p>
-            </div>
-          </li>
-          <li>
-            <span class="step-num">03</span>
-            <div>
-              <h3>Synthesise</h3>
-              <p class="long">Affinity maps, personas and journeys that make findings easy for a team to act on.</p>
-              <p class="short">Findings a team can act on.</p>
-            </div>
-          </li>
-          <li>
-            <span class="step-num">04</span>
-            <div>
-              <h3>Design &amp; validate</h3>
-              <p class="long">Turn insights into flows and prototypes, then test them with real users.</p>
-              <p class="short">Prototype, test, repeat.</p>
-            </div>
-          </li>
-        </ol>
+    <section class="wrap case" id="jtc">
+      <p class="eyebrow">Case 01 · Own product</p>
+      <h2>JustThreeCrumbs: meal plans for people with type 2 diabetes</h2>
+      <p class="lede">People with type 2 diabetes are told what to eat, but rarely helped to plan it. I set out to turn diet rules into a varied, realistic plan of meals people would enjoy — and to run it like a product, not a side project.</p>
+      <dl class="meta-grid">
+        <div class="meta"><dt>Role</dt><dd>Founder · product owner, designer, front-end</dd></div>
+        <div class="meta"><dt>Timeline</dt><dd><span class="red">start date – present</span></dd></div>
+        <div class="meta"><dt>Status</dt><dd>MVP live · <a class="red" href="https://just-three-crumbs.vercel.app/">just-three-crumbs.vercel.app</a></dd></div>
+        <div class="meta"><dt>Stack</dt><dd><span class="red">your stack</span> · Vercel</dd></div>
+      </dl>
+      <div class="case-phones">
+        <figure>
+          <img src="assets/jtc-landing-lg.jpg" alt="JustThreeCrumbs landing screen">
+          <figcaption><strong>Promise first</strong>Food you’ll enjoy, not a clinical diet — with a clear disclaimer up top</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/jtc-generator.jpg" alt="Meal plan generator screen">
+          <figcaption><strong>Targets from your profile</strong>Daily calories, protein, fat, carbs and fiber, then one button</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/jtc-plan-lg.jpg" alt="Generated meal plan screen">
+          <figcaption><strong>A plan you can shape</strong>Glycemic-load labels, regenerate or remove any meal</figcaption>
+        </figure>
+      </div>
+
+      <div class="block">
+        <h3 class="section-label">The problem</h3>
+        <p>Diet rules for type 2 diabetes are clear on paper but hard to live with. Confusing advice makes it hard to pick meals that are both safe and enjoyable; balancing calories, carbs and blood-sugar impact by hand is exhausting; and most apps are either too generic or too strict to use every day.</p>
+        <p class="todo">TODO · Add 1–2 sentences on why you personally started this — it makes the case memorable.</p>
+      </div>
+
+      <div class="block">
+        <h3 class="section-label">Product decisions</h3>
+        <div class="decisions">
+          <article class="decision"><h3>Try before you sign up</h3><p>“Continue as guest” keeps the barrier low; a note explains the plan lives in this browser until you create an account.</p></article>
+          <article class="decision"><h3>One condition, done well</h3><p>Type 2 diabetes first, other conditions marked “coming soon” — a deliberate narrow scope.</p></article>
+          <article class="decision"><h3>Honest about what it is</h3><p>A visible disclaimer: a planning tool, not a medical device or medical advice.</p></article>
+          <article class="decision"><h3>Make the numbers readable</h3><p>Each meal shows carbs, fiber, calories and a LOW / MEDIUM glycemic-load label.</p></article>
+          <article class="decision"><h3>Control without effort</h3><p>Regenerate or remove any meal; plans for 1 day, 3 days or a week.</p></article>
+          <article class="decision"><h3>Useful outside the app</h3><p>Export to PDF and a shopping list for the plan.</p></article>
+        </div>
+      </div>
+
+      <div class="case-phones">
+        <figure>
+          <img src="assets/jtc-condition.jpg" alt="Health condition selection screen">
+          <figcaption><strong>Narrow scope, said out loud</strong>Choose a condition; more coming soon</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/jtc-recipe.jpg" alt="Recipe detail screen">
+          <figcaption><strong>Recipe detail</strong>Nutrition at a glance, share of the day’s calories and carbs</figcaption>
+        </figure>
+      </div>
+      <p class="todo">TODO · Before publishing the app link: remove the “Medical-Approved” badge on the landing page (it contradicts the disclaimer and isn’t true), hide the “Use defaults (test)” / “Randomize test data” buttons, and check you have the rights to use the food photos.</p>
+
+      <div class="block">
+        <h3 class="section-label">Discovery setup</h3>
+        <p>Alongside the build I wrote the full research toolkit: business plan, research plan, interview script, usability testing guide, a week-by-week checklist and screeners in three languages.</p>
+      </div>
+
+      <div class="block">
+        <h3 class="section-label">What I tested &amp; found</h3>
+        <div class="todo-grid">
+          <div class="todo-card">Finding 1 · “X of 5…” + quote</div>
+          <div class="todo-card">Finding 2 + quote</div>
+          <div class="todo-card">Finding 3 + quote</div>
+        </div>
+        <p class="todo">TODO · Fill in after the 5 usability sessions: task success, ease scores, quotes, and the 1–2 changes you made (before/after screens).</p>
+      </div>
+
+      <div class="block">
+        <h3 class="section-label">What I learned</h3>
+        <p class="todo">TODO · 2–3 honest lessons. Hiring managers read reflection most closely.</p>
+      </div>
+
+      <a class="next" href="#toolkit"><span>Next case</span><strong>Landing-page toolkit →</strong></a>
+    </section>
+
+    <section class="wrap case" id="toolkit">
+      <p class="eyebrow">Case 02 · Work · Internal tools</p>
+      <h2>Landing-page toolkit: removing the slowest steps from my team’s day</h2>
+      <p class="lede">Our team ships a constant stream of new web pages. Starting each one took seven manual steps, and testing a sign-up flow needed a real phone, a real SIM and a real PIN — so in practice we tested the first screen and hoped the rest worked. I treated both as product problems.</p>
+      <dl class="meta-grid">
+        <div class="meta"><dt>Role</dt><dd>Self-initiated · define, design, build, roll out</dd></div>
+        <div class="meta"><dt>Users</dt><dd>Designers and developers on my team</dd></div>
+        <div class="meta"><dt>Built with</dt><dd>PowerShell / bash, VS Code, Playwright</dd></div>
+        <div class="meta"><dt>Status</dt><dd>FlowHop in use · tests in pilot</dd></div>
+      </dl>
+
+      <div class="block">
+        <h3 class="section-label">Part 1 · FlowHop: seven steps, one click</h3>
+        <p>Every new page meant the same routine: clone two repos, switch branch, copy two folders into the right brand folder, create a branch and commit, clean up, open the editor. It took several minutes and was easy to get slightly wrong — wrong branch, wrong folder, forgotten cleanup.</p>
+        <div class="split">
+          <div class="terminal">
+            <div># paste two repo links, press Hop</div>
+            <div>[1/6] Cloning source repo (branch v1)…</div>
+            <div class="dim">Brand folder: &lt;brand&gt;</div>
+            <div>[2/6] Target repo…</div>
+            <div>[3/6] Branch v1 in target repo…</div>
+            <div>[4/6] Copying folders…</div>
+            <div>[5/6] Committing…</div>
+            <div>[6/6] Removing temporary copy…</div>
+            <div>Done. Opened in VS Code (branch v1)</div>
+          </div>
+          <div class="note-stack">
+            <article><h3>Designed for trust, not just speed</h3><p>It never pushes — you always review the page first. It stops before touching anything if you have unsaved work, and always cleans up, even after an error.</p></article>
+            <article><h3>Works for any brand</h3><p>Finds the right folder by its contents, not its name, so nothing is hard-coded.</p></article>
+            <article><h3>Shipped like a product</h3><p>A one-click button in VS Code, a setup guide, a short explainer video, a test-case sheet, and a Mac version.</p></article>
+          </div>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3 class="section-label">Part 2 · Testing sign-up flows without a phone</h3>
+        <p>The key insight: the whole flow on the page is just two backend calls — “start” after the phone number and “verify” after the PIN. The response decides the next screen. So I mocked those two calls inside the test browser: the real page runs, but no SMS is sent and nobody is charged.</p>
+        <table class="table">
+          <thead><tr><th>Level</th><th>What it proves</th><th>When</th></tr></thead>
+          <tbody>
+            <tr><td>1 · Mocked backend (prototype ready)</td><td>Page UI, JavaScript, texts, every flow branch</td><td>Every page, every change</td></tr>
+            <tr><td>2 · Test numbers</td><td>Real backend responses</td><td>Daily, on staging</td></tr>
+            <tr><td>3 · Real SIM</td><td>Real operator and SMS, end to end</td><td>Rare smoke tests, key markets</td></tr>
+          </tbody>
+        </table>
+        <div class="impact-grid" style="margin-top:14px">
+          <article class="impact"><strong>10 checks · ~20 s</strong><p>per page: full flow, invalid number, wrong PIN, server error, double opt-in, plus page health</p></article>
+          <article class="impact"><strong>3 flow types</strong><p>tests are picked automatically by reading what each page’s own code supports</p></article>
+          <article class="impact"><strong>Caught a real break</strong><p>a broken screen switch was caught with a clear message in the prototype run</p></article>
+        </div>
+        <p style="margin-top:14px">Honest limits: mocked tests prove the page works, not that the operator sends the SMS — that’s what levels 2 and 3 are for.</p>
+      </div>
+
+      <div class="block">
+        <h3 class="section-label">Impact</h3>
+        <div class="impact-grid">
+          <article class="impact"><strong class="red">X min → Y min</strong><p>to set up a new page</p></article>
+          <article class="impact"><strong class="red">N colleagues</strong><p>using FlowHop</p></article>
+          <article class="impact"><strong class="red">N issues</strong><p>caught by tests in real use</p></article>
+        </div>
+        <p class="todo">TODO · Real numbers only: time 3 pages by hand vs. with FlowHop. Run the test suite once against live pages from the office network, then update “in pilot”. Add 1 colleague quote. Ask your manager what you may show — no company names, domains, operators or prices.</p>
+        <div class="todo-wide">Video: 30–45 s screen recording — FlowHop button → project opens → test run passes (sanitised)</div>
+      </div>
+
+      <a class="next" href="#template"><span>Next case</span><strong>Mobile sign-up template →</strong></a>
+    </section>
+
+    <section class="wrap case" id="template">
+      <p class="eyebrow">Case 03 · Work · Product design</p>
+      <h2>Rethinking a mobile sign-up template — and bringing research to the team</h2>
+      <p class="lede">Pages with the same structure and audience converted very differently, and nobody knew why. No UX research had ever been done. I chose research methods, wrote a ready-to-run study and redesigned our main mobile template.</p>
+      <dl class="meta-grid">
+        <div class="meta"><dt>Role</dt><dd>Self-initiated · research strategy, test plan, UX/UI</dd></div>
+        <div class="meta"><dt>Worked with</dt><dd>Marketing, account managers, developers</dd></div>
+        <div class="meta"><dt>Outcome</dt><dd>Template partly rolled out, well received</dd></div>
+        <div class="meta"><dt>Timeline</dt><dd><span class="red">month/year</span></dd></div>
+      </dl>
+
+      <p class="eyebrow" style="margin-top:32px;color:#a15b45">Before</p>
+      <div class="case-phones">
+        <figure>
+          <img src="assets/signup-before-1.jpg" alt="Old sign-up screen with all fields at once">
+          <figcaption><strong>All fields at once</strong>Five fields before the user knows why</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/signup-before-2.jpg" alt="Old questionnaire with every question on one screen">
+          <figcaption><strong>A wall of questions</strong>All questions on one screen</figcaption>
+        </figure>
+      </div>
+
+      <p class="eyebrow" style="margin-top:28px">After</p>
+      <div class="case-phones">
+        <figure>
+          <img src="assets/signup-after-1.jpg" alt="Redesigned sign-up screen with one email field">
+          <figcaption><strong>Clear entry</strong>One field, visible steps</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/signup-after-2.jpg" alt="Redesigned details screen with grouped fields">
+          <figcaption><strong>Grouped fields + why we ask</strong></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/signup-after-3.jpg" alt="Redesigned quiz screen with one question at a time">
+          <figcaption><strong>One question at a time</strong></figcaption>
+        </figure>
+      </div>
+      <p class="todo">TODO · Check “before” and “after” against the real template; keep both neutral (no brands, prizes, partner lists, consent screens).</p>
+
+      <div class="block">
+        <h3 class="section-label">Choosing the right methods</h3>
+        <div class="methods">
+          <article class="decision"><h3>UX Honeycomb</h3><p>A shared checklist for a “good” page.</p></article>
+          <article class="decision"><h3>Analytics first</h3><p>Find stable pages and spot outliers.</p></article>
+          <article class="decision"><h3>A/B tests, done right</h3><p>Strong hypothesis, mistakes listed upfront.</p></article>
+          <article class="decision"><h3>Fast qual tests</h3><p>Usability and first-impression tests.</p></article>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3 class="section-label">The research plan</h3>
+        <p>A moderated remote usability study with 5 participants matching our real audience: think-aloud, task success without help, satisfaction after each task — small enough to start the next week.</p>
+      </div>
+
+      <div class="block">
+        <h3 class="section-label">Outcome &amp; reflection</h3>
+        <p>The template was partly rolled out and the team liked working with it. The study is written and ready, but the business wasn’t ready to invest yet. The lesson was about selling research: a full framework is too big a first ask. Next time I’d start with one small test on one under-performing page and bring back a visible win.</p>
+        <p class="todo">TODO · Add a page-speed before/after (PageSpeed Insights) — only then claim “faster pages”.</p>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap about-grid">
+        <img class="about-photo" src="assets/maria.jpg" width="768" height="1024" alt="Portrait of Maria Fedorova">
+        <div class="about">
+          <p class="eyebrow">About</p>
+          <h2>Designer, builder, former QA</h2>
+          <p>I design and build web products, and I like the moment a design becomes something people actually use. Six years in QA and test automation — including leading QA at AOL in Dublin — taught me to think in edge cases. An MSc in Psychology and a medical degree taught me to look at behaviour through evidence.</p>
+          <p>Based in Amsterdam · Ukrainian, Russian — native · English — full professional · Dutch — A2–B1</p>
+        </div>
       </div>
     </section>
   </main>
 
-  <section class="cta" id="contact">
-    <div class="wrap cta-row">
-      <h2>Let’s talk <span>research.</span></h2>
-      <a class="btn btn-green" href="mailto:m.fedorova.ddesign@gmail.com">
-        <span class="desk">m.fedorova.ddesign@gmail.com</span>
-        <span class="mob">Email me</span>
-      </a>
-    </div>
-    <footer class="site-footer">
-      <div class="wrap footer-row">
-        <p>© 2026 Maria Fedorova · Amsterdam</p>
-        <p>
-          <a href="https://www.linkedin.com/">LinkedIn</a>
-          &nbsp;&nbsp;
-          <a href="cv/maria-fedorova-cv.pdf" download>CV / PDF</a>
-        </p>
+  <footer class="site-footer" id="contact">
+    <div class="wrap">
+      <div class="footer-brand">
+        <img class="avatar" src="assets/maria.jpg" width="34" height="34" alt="">
+        <strong>Maria Fedorova</strong>
       </div>
-    </footer>
-  </section>
-  <script src="js/main.js"></script>
+      <h2>Let’s talk</h2>
+      <p class="footer-links">
+        <a href="mailto:m.fedorova.ddesign@gmail.com">m.fedorova.ddesign@gmail.com</a>
+        <a href="https://www.linkedin.com/in/mariafedorova-ux">LinkedIn</a>
+        <a href="cv/Maria_Fedorova_CV_2026.pdf" download>CV (PDF)</a>
+      </p>
+      <p class="todo">TODO · Buy a domain (e.g. mariafedorova.com), host on Vercel, link the CV PDF.</p>
+    </div>
+  </footer>
+  <script src="js/main.js?v=3"></script>
 </body>
 </html>
