@@ -163,6 +163,28 @@ h2 { margin: 0; font-size: clamp(32px, 4vw, 46px); }
   color: var(--ink);
   font-size: 14px;
 }
+.case-shot {
+  margin: 28px 0 0;
+}
+.case-shot img {
+  width: 100%;
+  border-radius: 22px;
+  background: #eceee8;
+}
+.case-shot figcaption {
+  margin-top: 10px;
+  padding: 12px 16px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  color: var(--muted);
+  font-size: 14.5px;
+}
+.case-shot-plain { margin-top: 14px; }
+.methods.changed-notes { display: none; margin-top: 14px; }
+.work-visual-3 { gap: 10px; padding: 16px 10px; }
+.work-visual-3 img { width: 92px; }
+.case-row .work-visual-3 img { width: 96px; }
 
 .stats {
   display: grid;
@@ -668,6 +690,9 @@ h2 { margin: 0; font-size: clamp(32px, 4vw, 46px); }
   .case-phones figure, .case-phones img { width: 168px; }
   .work-visual { height: 240px; }
   .work-visual img { width: 100px; }
+  .work-visual-3 img, .case-row .work-visual-3 img { width: 78px; }
+  .case-shot img { border-radius: 16px; }
+  .methods.changed-notes { display: grid; }
   .case-row .work-visual, .cover-todo, .more-card .cover-todo { min-height: 240px; }
   .home-about img { width: 120px; height: 120px; }
 }
@@ -696,6 +721,8 @@ h2 { margin: 0; font-size: clamp(32px, 4vw, 46px); }
   .hero-actions .btn:last-child { width: 100%; }
   .section { padding: 48px 0; }
   .footer-bar { flex-direction: column; }
+  .work-visual-3 { gap: 6px; padding: 12px 8px; }
+  .work-visual-3 img, .case-row .work-visual-3 img { width: 72px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
