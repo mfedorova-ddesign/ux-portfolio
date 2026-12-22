@@ -684,6 +684,7 @@ h2 { margin: 0; font-size: clamp(32px, 4vw, 46px); }
   object-position: center 12%;
 }
 .home-about p { margin: 12px 0 18px; max-width: 40rem; color: #3d433c; }
+.home-about .home-about-place { margin: -6px 0 18px; font-weight: 600; color: var(--ink); }
 
 .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
 .skill-tags span {
