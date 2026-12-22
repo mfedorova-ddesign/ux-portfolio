@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/styles.css?v=14">
+  <link rel="stylesheet" href="../css/styles.css?v=15">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -33,59 +33,254 @@
       <a class="back" href="../index.html#work">← All work</a>
       <p class="eyebrow">Case 03 · Work · Product design</p>
       <h1>Rethinking a mobile sign-up template — and bringing research to the team</h1>
-      <p class="lede">Pages with the same structure and audience converted very differently, and nobody knew why. No UX research had ever been done. I chose research methods, wrote a ready-to-run study and redesigned our main mobile template.</p>
+      <p class="lede">Our prize landing pages asked for an email before saying what you could win, put nine questions on one page and hid consent to calls inside the button. I redesigned the template from scratch and backed every decision with research, a rule — or marked it honestly as “to be tested”.</p>
       <dl class="meta-grid">
-        <div class="meta"><dt>Role</dt><dd>Self-initiated · research strategy, test plan, UX/UI</dd></div>
+        <div class="meta"><dt>Role</dt><dd>Self-initiated · UX/UI, content, research plan</dd></div>
         <div class="meta"><dt>Worked with</dt><dd>Marketing, account managers, developers</dd></div>
-        <div class="meta"><dt>Outcome</dt><dd>Template partly rolled out</dd></div>
+        <div class="meta"><dt>Status</dt><dd>First version partly rolled out · redesign ready to test</dd></div>
         <div class="meta"><dt>Timeline</dt><dd><span class="red">month/year</span></dd></div>
       </dl>
-      <p class="in-short"><strong>In short:</strong> A redesigned template with visible steps, “why we ask” on every form and one question at a time — partly shipped — plus a research framework and a ready-to-run usability study.</p>
+      <p class="in-short"><strong>In short:</strong> A brand-neutral prize landing: the prize and closing date come first, the form asks one thing at a time, consent is a real choice, and contrast and tap sizes meet WCAG 2.2 AA. Each of the eight decisions is tagged by how sure we are.</p>
 
-      <figure class="case-shot">
-        <img src="../assets/template-entry-before-after.jpg" alt="Before and after of the sign-up entry screen: five fields at once became one email field with three visible steps">
-        <figcaption>Entry screen. Five fields at once became one field, with the three steps visible from the start.</figcaption>
-      </figure>
-
-      <figure class="case-shot">
-        <img src="../assets/template-new-flow.jpg" alt="The redesigned three-step flow: email, delivery details, then the quiz">
-        <figcaption>The new flow. E-mail, then delivery details with a line on why we ask, then the quiz.</figcaption>
-      </figure>
-
-      <figure class="case-shot">
-        <img src="../assets/template-quiz-before-after.jpg" alt="Before and after of the quiz: five questions on one screen became one card at a time with progress">
-        <figcaption>The quiz. A wall of five questions became one card at a time, with progress.</figcaption>
-      </figure>
-      <p class="todo">TODO · If you have screenshots of the real old template, send them; the “Before” screens will be redrawn from them.</p>
+      <div class="prize-stage">
+        <figure>
+          <img src="../assets/prize-hero.png" alt="New first screen: This could be at your door, with the gift box and a closing date">
+        </figure>
+        <figure>
+          <img src="../assets/prize-form.png" alt="Address screen: Where should we ship the gift box, with a shipping label filling in">
+        </figure>
+        <figure>
+          <img src="../assets/prize-quiz-yesno.png" alt="Quiz screen: Do you have a pet at home, with large Yes and No tiles">
+        </figure>
+      </div>
+      <p class="todo">TODO · Confirm the status line and timeline. Add the Figma prototype link once it is in a shareable place.</p>
 
       <div class="block">
-        <h2 class="section-label">What changed and why</h2>
-        <figure class="case-shot case-shot-plain">
-          <img src="../assets/template-what-changed.jpg" alt="Annotated screens: one complete hero image, visible steps, a line on why we ask, and one question at a time">
-        </figure>
-        <div class="methods changed-notes">
-          <article class="decision"><h3>One complete hero image</h3><p>A single scene in WebP/AVIF instead of layered cut-outs.</p></article>
-          <article class="decision"><h3>Visible steps</h3><p>A reusable three-step block shows where you are and what’s left.</p></article>
-          <article class="decision"><h3>Explain why we ask</h3><p>Each form step says in one line what the data is for.</p></article>
-          <article class="decision"><h3>One question at a time</h3><p>Tap-or-swipe cards with a progress bar instead of a wall of questions.</p></article>
+        <h2 class="section-label">What was wrong with the old landing</h2>
+        <p>I started from the live pages, not from taste. Four problems showed up on every variant.</p>
+        <div class="old-grid">
+          <figure>
+            <img src="../assets/prize-old-1.png" alt="Old first screen, client brand blurred, asking for an email before naming the prize">
+            <figcaption><strong>It gives no reason</strong>Asks for an email before saying what the prize is worth, when it is drawn or why.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/prize-old-2.png" alt="Old shipping form, client brand blurred, with many fields on one page">
+            <figcaption><strong>It asks too much at once</strong>Nine questions under “Shipping information”, incl. birth date, phone and email again.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/prize-old-3.png" alt="Old consent screen, partner names blurred, with agreement built into Continue">
+            <figcaption><strong>It hides the choice</strong>Consent to calls is built into CONTINUE; the way out is a link inside ~120 words.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/prize-old-4.png" alt="Old survey screen with a tiny radio question and a faded title">
+            <figcaption><strong>It looks like work</strong>“Take our 25-question survey”; tiny radio buttons, a title fading into grey.</figcaption>
+          </figure>
+        </div>
+        <p class="note-bar">Old pages, client brand and partner names blurred.</p>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">Where we started, and where we are</h2>
+        <div class="ba-stage">
+          <article class="ba-pair">
+            <p class="ba-label">First screen</p>
+            <div class="ba-phones">
+              <figure>
+                <img class="old-shot" src="../assets/prize-old-1.png" alt="Old first screen before the redesign">
+                <figcaption>Before</figcaption>
+              </figure>
+              <span class="ba-arrow" aria-hidden="true">→</span>
+              <figure>
+                <img src="../assets/prize-hero.png" alt="New first screen with the prize, date and reason first">
+                <figcaption>Now</figcaption>
+              </figure>
+            </div>
+            <p class="ba-caption">No headline, prize or date → prize, date and reason first</p>
+          </article>
+          <article class="ba-pair">
+            <p class="ba-label">Form</p>
+            <div class="ba-phones">
+              <figure>
+                <img class="old-shot" src="../assets/prize-old-2.png" alt="Old form with every field on one page">
+                <figcaption>Before</figcaption>
+              </figure>
+              <span class="ba-arrow" aria-hidden="true">→</span>
+              <figure>
+                <img src="../assets/prize-form.png" alt="New form asking one question at a time">
+                <figcaption>Now</figcaption>
+              </figure>
+            </div>
+            <p class="ba-caption">One long page → one question, one reason</p>
+          </article>
+          <article class="ba-pair">
+            <p class="ba-label">Consent to calls</p>
+            <div class="ba-phones">
+              <figure>
+                <img class="old-shot" src="../assets/prize-old-3.png" alt="Old consent built into the Continue button">
+                <figcaption>Before</figcaption>
+              </figure>
+              <span class="ba-arrow" aria-hidden="true">→</span>
+              <figure>
+                <img src="../assets/prize-consent.png" alt="New consent screen with equal Yes and No buttons">
+                <figcaption>Now</figcaption>
+              </figure>
+            </div>
+            <p class="ba-caption">Agreeing built into the button → yes and no weigh the same</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="block idea-split">
+        <div>
+          <h2 class="section-label">One idea carries the page</h2>
+          <p>A form is a chore until it is about something. So the page has one idea: <strong>a parcel with your name on it.</strong></p>
+          <p>The hero is a gift box labelled “Ship to: you”. Each answer fills in the label, and when the address is done the label lands on the box — “The label is on, Anna”. “Where should we ship the gift box?” becomes a natural question instead of a demand for data.</p>
+        </div>
+        <div class="prize-stage prize-stage-tight">
+          <figure>
+            <img src="../assets/prize-form.png" alt="Form filling in the shipping label as the address is typed">
+          </figure>
+          <figure>
+            <img src="../assets/prize-label.png" alt="Gift box with Anna Miller’s address on the label">
+          </figure>
         </div>
       </div>
 
       <div class="block">
-        <h2 class="section-label">Choosing the right research methods</h2>
+        <h2 class="section-label">Eight decisions — and how sure I am</h2>
+        <p>Every change in the hand-off deck carries a tag. It tells the team what is proven, what is required, and what we still need to test.</p>
+        <div class="sure-grid">
+          <article class="decision">
+            <p class="sure-tag sure-judgement">Our judgement, to be tested</p>
+            <h3>One idea carries the page</h3>
+            <p>The hero is a parcel labelled “Ship to: you”. The form fills in the label, and at the end the label lands on the box — so every field has a visible result.</p>
+          </article>
+          <article class="decision">
+            <p class="sure-tag sure-research">Backed by research</p>
+            <h3>The first screen says what you can win</h3>
+            <p>Prize, closing date and reason come before any question. The hero is in the HTML with high priority and never lazy-loaded (Chrome LCP guidance).</p>
+          </article>
+          <article class="decision">
+            <p class="sure-tag sure-judgement">Our judgement, to be tested</p>
+            <h3>The words promise a chance, never a win</h3>
+            <p>“This could be at your door”, not “You’ve won”.</p>
+          </article>
+          <article class="decision">
+            <p class="sure-tag sure-rule">Backed by a rule</p>
+            <h3>A real closing date instead of fake urgency</h3>
+            <p>“Entries close March 31, 2027” — no countdown, no “only today”. The FTC lists fake timers and false scarcity as dark patterns.</p>
+          </article>
+          <article class="decision">
+            <p class="sure-tag sure-rule">Backed by a rule</p>
+            <h3>Social proof from real winners or not at all</h3>
+            <p>The fake “Sandra V. just finished a survey!” pop-up is gone; there is room for one real past winner. Fake testimonials are banned by an FTC rule (2024).</p>
+          </article>
+          <article class="decision">
+            <p class="sure-tag sure-research">Backed by research</p>
+            <h3>One thing at a time</h3>
+            <p>Address, contact and birthday each get their own screen, with progress on top. GOV.UK starts every form this way — and we can see where people leave.</p>
+          </article>
+          <article class="decision">
+            <p class="sure-tag sure-judgement">Our judgement, to be tested</p>
+            <h3>Every personal question gives its reason</h3>
+            <p>“How can we reach you if you win?” if the data is used for anything else, the sentence has to change first.</p>
+          </article>
+          <article class="decision">
+            <p class="sure-tag sure-rule">Backed by a rule</p>
+            <h3>Consent to calls is a real choice</h3>
+            <p>A separate screen; yes and no look the same; the entry counts either way; the full wording is one tap away. Needs legal review.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">Each kind of question gets its own control</h2>
+        <div class="prize-stage prize-stage-4">
+          <figure>
+            <img src="../assets/prize-quiz-yesno.png" alt="Yes or no question with two large tiles">
+            <figcaption><strong>Yes or no</strong>Two large tiles. One tap moves on.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/prize-quiz-drive.png" alt="One-answer question with options A to D">
+            <figcaption><strong>One answer</strong>All options visible. A to D.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/prize-quiz-multi.png" alt="Several-answers question with check marks and a counted button">
+            <figcaption><strong>Several answers</strong>Check marks; the button counts them.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/prize-quiz-work.png" alt="Long list question with search instead of a dropdown">
+            <figcaption><strong>Long list</strong>Search and list instead of a dropdown.</figcaption>
+          </figure>
+        </div>
+        <p class="note-bar"><strong>Backed by research:</strong> dropdowns are a poor fit for fewer than 5 or more than 10 options (Baymard, Nielsen Norman Group). The game-show look is our own idea.</p>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">Readable and easy to tap — measured, not assumed</h2>
+        <div class="impact-grid">
+          <article class="impact"><strong>10.7 : 1</strong><p>Headline contrast on yellow. The minimum for text is 4.5 : 1; the old white titles on grey reached 1.6.</p></article>
+          <article class="impact"><strong>58 px</strong><p>Height of the main buttons. WCAG 2.2 asks for at least 24.</p></article>
+          <article class="impact"><strong>7.1 : 1</strong><p>Contrast of the smallest print in the footer — the weakest text on the page.</p></article>
+        </div>
+        <p class="measure-note">Contrast and tap size are ready for WCAG 2.2 AA. Keyboard, focus and screen readers can only be checked on the built page.</p>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">The ending is as clear as the beginning</h2>
+        <div class="prize-stage">
+          <figure>
+            <img src="../assets/prize-consent.png" alt="Consent screen with equal Yes and No buttons">
+            <figcaption><strong>A real choice</strong>Separate screen; the entry counts either way.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/prize-samples.png" alt="Samples screen with a full-size No samples button">
+            <figcaption><strong>Samples, no pressure</strong>Saying no is a full-size button.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/prize-ending.png" alt="Confirmation screen explaining how the winner hears from us">
+            <figcaption><strong>A clear ending</strong>How the winner hears from us, and how to spot a fake.</figcaption>
+          </figure>
+        </div>
+        <p class="note-bar">Prize pages compete with prize scams, so the last screen says it outright: “We never ask a winner for a payment or card number.”</p>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">One template, any brand</h2>
+        <div class="prize-stage">
+          <figure>
+            <img src="../assets/prize-brand-your.png" alt="Yourbrand version of the prize landing">
+            <figcaption>Yourbrand</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/prize-brand-coffee.png" alt="Coffee brand version of the prize landing">
+            <figcaption>Coffee brand</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/prize-brand-home.png" alt="Home brand version of the prize landing">
+            <figcaption>Home brand</figcaption>
+          </figure>
+        </div>
+        <p class="note-bar">A brand changes the image, the colour theme, the headline font and the prize line. Layout, form, consent, questions and tested copy stay. In Figma a brand is a mode of the colour variables — one switch recolours a screen.</p>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">Bringing research to the team</h2>
         <div class="methods">
           <article class="decision"><h3>UX Honeycomb</h3><p>A shared checklist for a “good” page.</p></article>
           <article class="decision"><h3>Analytics first</h3><p>Stable pages vs. outliers.</p></article>
           <article class="decision"><h3>A/B tests, done right</h3><p>Strong hypothesis, common mistakes listed upfront.</p></article>
           <article class="decision"><h3>Fast qual tests</h3><p>Usability and 10-second tests.</p></article>
         </div>
-        <p style="margin-top:16px">I wrote a moderated remote usability study with 5 participants matching our real audience: think-aloud, task success without help, satisfaction after each task — small enough to start the next week.</p>
+        <p class="research-copy">I wrote a moderated remote usability study with 5 participants matching our real audience: think-aloud, task success without help, satisfaction after each task — small enough to start the next week. For the new template, the first step is a baseline from the old landing: visitors, emails, finished forms and opt-ins. One screen per question then shows exactly where people leave.</p>
+        <p class="todo">TODO · Add the baseline numbers from the old landing and, after a test, the before/after results. Until then, keep claims to what the page does, not what it achieved.</p>
       </div>
 
       <div class="block">
         <h2 class="section-label">Outcome &amp; reflection</h2>
-        <p>The template was partly rolled out and the team liked working with it. The study is ready, but the business wasn’t ready to invest yet. The lesson was about selling research: a full framework is too big a first ask. Next time I’d start with one small test on one under-performing page and bring back a visible win.</p>
-        <p class="todo">TODO · Add a page-speed before/after (PageSpeed Insights) — only then claim “faster pages”.</p>
+        <p>The first version of the template was partly rolled out and the team liked working with it. The redesign is ready to test, with a hand-off deck that explains every decision and its source. The research study is written, but the business wasn’t ready to invest yet.</p>
+        <p>Two lessons. Selling research: a full framework is too big a first ask — next time I’d start with one small test on one under-performing page and bring back a visible win. And labelling: tagging each decision as research, rule or judgement made reviews faster, because people argued about the right things.</p>
+        <p class="todo">TODO · Check the second lesson matches your experience — rewrite it in your own words if not.</p>
       </div>
 
       <a class="next" href="gp-research.html"><span>Next case</span><strong>Finding a GP in a new country</strong><em>Case 04 →</em></a>
