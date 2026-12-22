@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Finding a GP in a new country — Maria Fedorova</title>
-  <meta name="description" content="Generative research on how newcomers find and book a GP after moving to a new country.">
+  <meta name="description" content="Newcomers don’t lack doctors to look at — they lack proof they can get in. Interviews, synthesis, information architecture and ten high-fidelity screens.">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/styles.css?v=11">
+  <link rel="stylesheet" href="../css/styles.css?v=17">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -31,31 +31,114 @@
   <main id="main" class="case-page">
     <article class="wrap">
       <a class="back" href="../index.html#work">← All work</a>
-      <p class="eyebrow">Case 04 · Personal project · User research</p>
-      <h1>Finding a GP in a new country: what newcomers need before they need a doctor</h1>
-      <p class="lede">Moving to a new country means learning a new healthcare system at the moment you need it most. I wanted to understand how people choose and book a doctor — and what’s different for newcomers.</p>
+      <p class="eyebrow">Case 04 · Personal project · Research to UI</p>
+      <h1>Finding a GP in a new country: newcomers don’t lack doctors to look at — they lack proof they can get in</h1>
+      <p class="lede">Moving to a new country means learning a new healthcare system at the moment you need it most. I took it end to end: research goals, interviews and synthesis, then the app’s information architecture and ten high-fidelity screens that answer what people told me.</p>
       <dl class="meta-grid">
-        <div class="meta"><dt>Role</dt><dd>Research planning, interviews, synthesis</dd></div>
-        <div class="meta"><dt>Method</dt><dd>Competitor analysis · 3 interviews · affinity map</dd></div>
-        <div class="meta"><dt>Participants</dt><dd>3 people who relocated (NL, PL, CZ)</dd></div>
+        <div class="meta"><dt>Role</dt><dd>Solo: research, IA, UI design</dd></div>
+        <div class="meta"><dt>Method</dt><dd>3 competitors · 3 interviews · synthesis · IA · 10 hi-fi screens</dd></div>
+        <div class="meta"><dt>Participants</dt><dd>3 people who moved from Ukraine (NL, PL, CZ)</dd></div>
         <div class="meta"><dt>Timeline</dt><dd><span class="red">month/year</span></dd></div>
       </dl>
-      <p class="in-short"><strong>In short:</strong> Reviews decide, but newcomers filter first by language, new-patient availability and insurance — and today that journey is split across several apps.</p>
+      <p class="in-short"><strong>In short:</strong> All three want the same five things: reviews in volume, the doctor’s languages, the earliest slot, online booking and a map. The trouble starts after they pick a doctor — coverage, capacity and paperwork are scattered, and no competitor closes that loop.</p>
+
+      <figure class="gp-figure">
+        <img src="../assets/gp-cover.jpg" alt="Interview sticky notes beside the search, access and booking screens">
+      </figure>
 
       <div class="block">
         <h2 class="section-label">How I ran it</h2>
-        <div class="steps">
-          <div class="step"><b>1</b><span>Goals → 6 research questions</span></div>
+        <div class="steps steps-6">
+          <div class="step"><b>1</b><span>Research goals → 6 questions, each mapped to interview questions</span></div>
           <div class="step"><b>2</b><span>Competitor analysis of 3 services</span></div>
-          <div class="step"><b>3</b><span>Script v1 → v2 in 6 sections</span></div>
-          <div class="step"><b>4</b><span>Three 1-hour interviews</span></div>
-          <div class="step"><b>5</b><span>Affinity mapping</span></div>
+          <div class="step"><b>3</b><span>Interview script v1 → v2: 30 questions in 6 sections</span></div>
+          <div class="step"><b>4</b><span>Three 1-hour remote interviews</span></div>
+          <div class="step"><b>5</b><span>Card sort: 66 notes → 17 themes</span></div>
+          <div class="step"><b>6</b><span>Affinity map, empathy maps, journey and story map</span></div>
         </div>
-        <div class="evidence">
-          <div class="todo-card">Competitor analysis table (3 services: strengths, gaps)</div>
-          <div class="todo-card">Affinity diagram photo</div>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">The answer on one page</h2>
+        <p>Three interviews with people who moved from Ukraine to the Netherlands, Poland and the Czech Republic, read against three competitor services.</p>
+        <div class="gp-personas">
+          <article class="gp-p1">
+            <h3>P1, Amsterdam</h3>
+            <p>Male, 35, software engineer. Needed a GP once, after moving. Took the first practice rated 4.8 near home. Fine with the process overall.</p>
+          </article>
+          <article class="gp-p2">
+            <h3>P2, Wrocław</h3>
+            <p>Female, 34, psychologist on maternity leave. Searches almost every time she needs a doctor, mostly a pediatrician. Juggles two apps.</p>
+          </article>
+          <article class="gp-p3">
+            <h3>P3, Prague</h3>
+            <p>Female, 34, VP of HR. Searches mostly for a pediatrician. Doesn’t speak Czech, so language comes first. Frustrated by long waits.</p>
+          </article>
         </div>
-        <p class="todo">TODO · Add the competitor analysis and the affinity diagram — they’re the evidence behind the findings below.</p>
+        <div class="gp-insights">
+          <article>
+            <h3>All three want the same five things</h3>
+            <p>Reviews in volume, the doctor’s languages, the earliest slot, online booking and a map.</p>
+          </article>
+          <article>
+            <h3>They split on three others</h3>
+            <p>Insurance, distance and profile depth matter a lot to some and not at all to others. Make them optional.</p>
+          </article>
+          <article>
+            <h3>Urgency rewrites the ranking</h3>
+            <p>When P3 needs a doctor fast, only availability and location count. Reviews and language drop away.</p>
+          </article>
+          <article>
+            <h3>No competitor closes the loop</h3>
+            <p>One has reviews without booking, one books only virtual visits in the US, one doesn’t work properly.</p>
+          </article>
+        </div>
+
+        <div class="gp-table-wrap">
+          <table class="gp-table">
+            <caption class="sr-only">What each person needs, and who already offers it</caption>
+            <thead>
+              <tr>
+                <th>Need</th>
+                <th>P1</th>
+                <th>P2</th>
+                <th>P3</th>
+                <th>ZorgkaartNederland</th>
+                <th>Doctor On Demand</th>
+                <th>Medizen</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Reviews, and plenty of them</td><td class="p1">Top priority</td><td class="p2">Top priority</td><td class="p3">Second priority</td><td>Yes, its core</td><td>No doctor info</td><td>Ratings, broken</td></tr>
+              <tr><td>Languages the doctor speaks</td><td class="p1">Wants it</td><td class="p2">Second priority</td><td class="p3">Top priority</td><td>No multilingual support</td><td>Not recorded</td><td>Not recorded</td></tr>
+              <tr><td>Earliest available slot</td><td class="p1">Wants it</td><td class="p2">Checks first</td><td class="p3">Top when urgent</td><td>No</td><td>Not recorded</td><td>Yes, broken</td></tr>
+              <tr><td>Booking without a phone call</td><td class="p1">Calls, wants online</td><td class="p2">Avoids the phone</td><td class="p3">Hates calling</td><td>No</td><td>Virtual visits only</td><td>Not recorded</td></tr>
+              <tr><td>Doctors on a map</td><td class="p1">Prefers it to a list</td><td class="p2">Wants it</td><td class="p3">Likes it</td><td>Map doesn’t work</td><td>Not recorded</td><td>Yes, broken</td></tr>
+              <tr><td>Close to home</td><td class="p1">Main criterion</td><td class="p2">Not important</td><td class="p3">Third priority</td><td>Partly, by filters</td><td>No, virtual only</td><td>Yes, broken</td></tr>
+              <tr><td>Insurance coverage shown</td><td class="p1">Assumes all covered</td><td class="p2">Needs a second app</td><td class="p3">Very important</td><td>Not recorded</td><td>Yes, useful check</td><td>Not recorded</td></tr>
+              <tr><td>Detailed doctor profile</td><td class="p1">Prefers less</td><td class="p2">Wants a lot</td><td class="p3">Wants credentials</td><td>Sparse cards</td><td>No</td><td>Basic info</td></tr>
+              <tr><td>All health records in one place</td><td class="p1">Not raised</td><td class="p2">Wants it</td><td class="p3">Likes it</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="gp-note"><strong>How far to trust this.</strong> Three people give direction, not proof. All moved from Ukraine, are 34 or 35 and use apps every day. No accessibility needs came up in the notes, and P2 and P3 mostly searched for a pediatrician, not a GP.</p>
+        <p class="research-copy">Needs matrix. What each person needs, and which of the three services already offers it. “Not recorded” means the competitor analysis says nothing on that point.</p>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">From 66 notes to 11 patterns</h2>
+        <p>Each note is one thing a person said, lightly shortened. Colour stays with the person through every step, so any pattern can be traced back to who said it — and whether it’s shared or belongs to one person.</p>
+        <figure class="gp-figure">
+          <img src="../assets/gp-sort.png" alt="Card sort: 66 notes collected by person, then sorted into 17 themes">
+          <figcaption>Step 1–2: card sort. Collect by person, then sort the same cards by meaning: pain points, goals, motivations.</figcaption>
+        </figure>
+        <figure class="gp-figure">
+          <img src="../assets/gp-affinity-a.png" alt="Affinity patterns for who is a good doctor, and where to go and how soon">
+        </figure>
+        <figure class="gp-figure">
+          <img src="../assets/gp-affinity-b.png" alt="Affinity patterns for booking and staying in control">
+          <figcaption>Affinity map. Eleven patterns under three questions newcomers ask: Who is a good doctor for me? Where can I go, and how soon? Can I book it and stay in control? Each pattern ends in a design move.</figcaption>
+        </figure>
       </div>
 
       <div class="block">
@@ -65,57 +148,118 @@
             <b>1</b>
             <div>
               <h3>Reviews decide — but only in volume</h3>
-              <p>All three chose mainly by rating and reviews, and trusted them only when there were many.</p>
+              <p>All three chose mainly by rating, and trusted it only with many reviews. Design move: show the review count whenever a rating appears.</p>
               <q>“I trust reviews if there are a lot of them.”</q>
             </div>
           </article>
           <article class="finding">
             <b>2</b>
             <div>
-              <h3>Newcomers filter differently</h3>
-              <p>After relocating, language jumped to the top. In the Netherlands, a key question was simply whether a GP accepts new patients.</p>
+              <h3>After a move, language can outrank everything</h3>
+              <p>For the participant in Prague it became the top filter; the other two wanted it on the card. Design move: language as a first-screen filter.</p>
             </div>
           </article>
           <article class="finding">
             <b>3</b>
             <div>
-              <h3>The journey is split across apps</h3>
-              <p>Checking insurance coverage in one app and reviews in another; one participant still booked by phone because there was no online option.</p>
-              <q>“Super uncomfortable.”</q>
+              <h3>“Can I even go there?” — nobody says upfront</h3>
+              <p>Whether a GP takes new patients, whether insurance covers them, which papers you need: all three hit this wall after choosing. It’s the lowest point of the journey.</p>
+              <q>“Super uncomfortable.” — on switching between two apps</q>
             </div>
           </article>
           <article class="finding">
             <b>4</b>
             <div>
-              <h3>“How soon?” beats “how close?” when it’s urgent</h3>
-              <p>Availability became the main filter when someone needed a doctor fast.</p>
+              <h3>Urgency rewrites the ranking</h3>
+              <p>When someone needs a doctor fast, only availability and location count; reviews and language drop away. Design move: the earliest slot on every result.</p>
             </div>
           </article>
           <article class="finding">
             <b>5</b>
             <div>
-              <h3>Less is more</h3>
-              <p>Long onboarding questionnaires, unclear options and too many notifications put people off — but reminders and earlier-slot alerts were welcome.</p>
+              <h3>Nobody wants to call — or to be spammed</h3>
+              <p>All three want doctor → time → confirm, with no phone step. Reminders and earlier-slot alerts are welcome; ads and frequent pushes are not.</p>
+              <q>“I hate when an app sends too many notifications.”</q>
             </div>
           </article>
         </div>
-        <p class="todo">TODO · Check these 5 themes against your affinity diagram — use your own groupings if they differ.</p>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">Two kinds of newcomer</h2>
+        <p>The same need splits two ways. One wants a good-enough doctor nearby with as little effort as possible; the other searches again and again for a child and does the homework — but in three places.</p>
+        <figure class="gp-figure">
+          <img src="../assets/gp-empathy.png" alt="Empathy maps for the nearby pragmatist and the family organizer">
+        </figure>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">The trouble starts after they pick a doctor</h2>
+        <figure class="gp-figure">
+          <img src="../assets/gp-journey.png" alt="User journey from needing a doctor through search, compare, check I can go, book, wait and afterwards">
+        </figure>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">What to build first</h2>
+        <figure class="gp-figure">
+          <img src="../assets/gp-story.png" alt="User story map with Must, Should and Could rows across search, locate, judge, check access, book and stay in control">
+        </figure>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">Four places, one short path to a visit</h2>
+        <p>The app has four sections — Find, Visits, Health, Profile — and every page traces back to the interviews: Must means all three people raised it, Should two, Could one. Find opens without an account; the account is created only at Confirm, once there’s something worth saving.</p>
+        <figure class="gp-figure">
+          <img src="../assets/gp-ia.png" alt="App architecture with Find, Visits, Health and Profile, and the path to a first visit">
+        </figure>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">The path to a first visit</h2>
+        <figure class="gp-figure">
+          <img src="../assets/gp-flow.png" alt="Five screens: search, compare, check access, choose a time, confirm">
+        </figure>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">From finding to screen</h2>
+        <p>The result card is where the research pays off: each line answers one of the deal-breakers people described.</p>
+        <figure class="gp-figure">
+          <img src="../assets/gp-result.png" alt="Doctor result card annotated with review count, languages, covered and taking new patients, and earliest slot">
+        </figure>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">Before and after the visit</h2>
+        <figure class="gp-figure">
+          <img src="../assets/gp-after.png" alt="Map, visits, health timeline, notification settings and out-of-hours screens">
+        </figure>
       </div>
 
       <div class="block">
         <h2 class="section-label">Design principles</h2>
         <div class="methods">
-          <article class="decision"><h3>Newcomer filters</h3><p>Language, accepting new patients, insurance, earliest slot.</p></article>
-          <article class="decision"><h3>One place</h3><p>Search, reviews, coverage and booking together.</p></article>
-          <article class="decision"><h3>Map and list</h3><p>Distance and transport at a glance.</p></article>
-          <article class="decision"><h3>Quiet by default</h3><p>Few, useful notifications only.</p></article>
+          <article class="decision"><h3>Proof you can get in</h3><p>Covered, taking new patients and papers needed — on the card, before booking.</p></article>
+          <article class="decision"><h3>Newcomer filters first</h3><p>Language and how soon on the first screen.</p></article>
+          <article class="decision"><h3>One place, no phone</h3><p>Search, reviews, coverage and booking together.</p></article>
+          <article class="decision"><h3>Quiet by default</h3><p>Reminders and earlier-slot alerts on; ads never.</p></article>
         </div>
-        <div class="todo-wide">If you made wireframes/prototype: 2–3 screens here. If not, remove this block and keep the case as pure research.</div>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">What I’d test next</h2>
+        <p>A moderated test with 5 newcomers on the core path: find a GP who speaks your language and book the earliest visit. I’d measure task success without help, time to book, and whether people trust “Can I go here?” without opening the profile.</p>
+      </div>
+
+      <div class="block">
+        <h2 class="section-label">How far to trust this</h2>
+        <p>Three people give direction, not proof. All moved from Ukraine, are 34 or 35 and use apps every day; no accessibility needs came up, and two of them mostly searched for a pediatrician, not a GP. I marked every “so that” and “done when” in the story map as my reading, to be confirmed with users.</p>
       </div>
 
       <div class="block">
         <h2 class="section-label">Reflection</h2>
-        <p>Three participants, all relocated from the same country, is a narrow sample: enough to find patterns, not to generalise. Next, I’d recruit people from more backgrounds, including locals, and test a low-fidelity prototype built around the four filters.</p>
+        <p>The most useful decision was keeping each person’s colour through every artefact: it made it obvious which patterns were shared and which belonged to one voice. Next, I’d widen the sample — more countries of origin, locals, people with accessibility needs — and run the usability test above before adding anything beyond the Must row.</p>
       </div>
 
       <a class="next" href="justthreecrumbs.html"><span>Next case</span><strong>JustThreeCrumbs</strong><em>Back to Case 01 →</em></a>
